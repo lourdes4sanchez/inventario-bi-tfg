@@ -1,0 +1,58 @@
+
+# Datos originales y procesados
+data/raw/
+data/processed/
+
+# Bases de datos generadas
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Modelos entrenados
+*.joblib
+*.pkl
+
+# Archivos de datos pesados
+*.parquet
+*.npz
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Configuracion local
+.vscode/
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos temporales
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+
+# Resultados con registros individuales
+outputs/metrics/anomalias_precio.csv
+outputs/metrics/muestra_predicciones_priorizadas.csv
+outputs/metrics/sqlite_muestra_alertas.csv
+outputs/metrics/ventas_acumuladas_sku.csv
+
+# Registros locales de ejecucion
+outputs/metrics/*_terminal.txt
+# Copias de seguridad
+backups/
